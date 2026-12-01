@@ -1,0 +1,44 @@
+{
+  "sequence": "SEQ_SLIM_IDOLCHU",
+  "workflow_mode": "story_first",
+  "description": "아이돌츄tv 릴 제작 스토리 선행(Story-First) 역할별 모델 분업 및 기존 자막 서식 기본 설정",
+  "sourcing_guidelines": {
+    "story_first": true,
+    "prefer_artist_footage": ["official_4k_live", "concert_behind", "youtube_self_content", "interview_talk", "fancam_4k"],
+    "max_news_cuts": 1,
+    "note": "뉴스 화면은 꼭 필요한 증거 자료(공식 일정표 등) 0~1컷 이내로 최소화하고, 아티스트 본인 공식 무대·비하인드·육성 영상 중심으로 구성"
+  },
+  "roles": {
+    "sourcing_and_video": {
+      "label": "주제 선정·팩트체크 및 스토리 맞춤 영상 작업 (PD)",
+      "model": "gemini-4-neon-high",
+      "display_name": "Gemini 4 Neon (High)",
+      "stages": [
+        "1_topic_and_factcheck",
+        "3_story_matched_sourcing_and_download",
+        "4_cutlist_video_audio_render_and_gate",
+        "5_visual_qc"
+      ]
+    },
+    "copywriter": {
+      "label": "스토리라인·샷 리스트·배너·자막·제목·댓글 선행 작성 (작가)",
+      "model": "claude-opus-5-5-high",
+      "display_name": "Claude Opus 5.5 (High)",
+      "stages": [
+        "2_storyline_and_shotlist",
+        "2_headline_banner",
+        "2_subtitles",
+        "2_yt_title_and_hashtags",
+        "2_pinned_comment"
+      ]
+    }
+  },
+  "subtitle_defaults": {
+    "subtitle_style": "blackbox",
+    "distinct_sub_styles": true,
+    "overlay_layout": "face_safe",
+    "highlight_brackets": true,
+    "allow_unicode_emoji": false,
+    "korean_text_emoticons": ["ㅋㅋ", "ㅠㅠ", "ㅜㅜ", ";;", "..."]
+  }
+}

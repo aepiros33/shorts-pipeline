@@ -1,0 +1,287 @@
+{
+ "_fields": {
+  "slug": "YYYYMMDD_name. 출력 파일명 <name>_9x16_yt_<date>_v<N>.mp4 (name/date 필드로 덮어쓰기 가능)",
+  "headline": "2줄, 줄당 9-11자. Y230-450, 80px. [대괄호]=노란 강조",
+  "headline_until": "헤드라인 노출 끝 시각(s). 보통 c2 끝",
+  "yt_title": "본문 15-20자(해시태그 제외, 해시태그는 yt_title.txt에서 3개)",
+  "narrative_type / narrative / evidence / freshness": "기획 근거(원영이 0단계용). 렌더에는 안 쓰임",
+  "main_audio": "src=유튜브 ID, start/end=원음 무편집 구간(s). file 생략 시 MEDIA/proxy/<src>.mp4. tail={start,end,file?}=끝 컷용 다른 구간(곡 끝 환호 등), 0.3s 크로스페이드",
+  "source_types": "사람이 읽는 화면 종류 목록. 음방 무대들은 1종, 시상 리액션은 비하인드가 아님",
+  "loop": "true(기본)=마지막 컷이 0.8s 디졸브로 c1 첫 프레임에 이어짐",
+  "watermark": "기본 @idolchu_tv (env REEL_WM)",
+  "cuts[].n/step": "c1..c6 / Step 1,2,3,4,4b,5 (클라이맥스는 step 4: 10s 이후 시작, ≥4.5s, 설명 자막 없음. 자막이 비는 연속 구간은 최대 5.0s — 클라이맥스가 5초를 넘으면 5초 이내로 줄이거나 앞·뒤에 짧은 자막을 남긴다)",
+  "cuts[].out": "[시작,끝] 출력 타임라인(s), 빈틈 없이 연속",
+  "cuts[].url/src_range": "원본 링크와 원본 절대 시각. lipsync=true면 src_range[0] = main_audio.start + out[0]",
+  "cuts[].local/local_ss": "MEDIA 기준 고화질 클립 경로와 그 클립 안 시작 시각(= src_range[0] - 클립 시작)",
+  "cuts[].crop": "[x,y,w,h] 소스 픽셀. 9:16 비율, 확대(1920/h) ≤2×. 눈~입이 출력 Y500-1250에 오게",
+  "cuts[].zoom": "선택, [1.0,1.12] 상단 기준 크립 줌(Step 3)",
+  "cuts[].speed": "선택, <1.0 슬로(B-roll 전용)",
+  "cuts[].sub": "0 또는 2줄, 합계 22-26자(대괄호 제외), 줄당 11-13자 권장. ~입니다 금지. 마지막 컷=구어체 양자택일 질문(vs 없이)",
+  "cuts[].credit": "하단 작은 출처 표기",
+  "cuts[].scene/face/note": "scdet 샷 경계·얼굴 위치 근거(사람용)",
+  "subtitle_style": "기본 blackbox(표준: 줄마다 둥근 검은 박스 ~75%, 흰 글자·노란 강조, 중앙 x=540, Y1280-1500). 'stroke'=구 외곽선 스타일",
+  "overlay_layout": "Optional preset name from karina/template/overlay_layouts.py. Omit or 'default' keeps historical banner Y=340 / size 80 and watermark (80,145). 'face_safe' raises the 2-line banner into the top 8–10% margin (cy=232, size 68, lh=1.00) and parks the watermark at (80,50) so it does not cover a tight CU face. Per-field headline_* / watermark_* keys still override the preset."
+ },
+ "slug": "20261117_ive_mma",
+ "stage": "sample (2026-11-17 아이브 MMA, 원영이 2차 PASS본)",
+ "headline": [
+  "음방 1위 없이 끝난",
+  "아이브의 2주 뒤"
+ ],
+ "yt_title": "1위 없던 아이브, 2주 뒤 고척돔",
+ "narrative_type": "C",
+ "narrative": "Type C 시간차: 음방 1위 없이 끝난 'Looks Can Kill' 활동(~11/1) -> 2주 뒤 MMA2026 고척돔 무대 -> 그날 밤 대상 포함 5관왕",
+ "evidence": [
+  {
+   "claim": "Looks Can Kill 활동 중 음방 1위 기록 확인 안 됨(11/11 기준), 10/30 뮤뱅 2위, 데뷔곡 ELEVEN 13관왕",
+   "url": "https://www.tpick.co.kr/post/14608",
+   "date": "2026-11-11"
+  },
+  {
+   "claim": "11/1 인기가요로 음방 활동 종료",
+   "url": "https://www.starnewskorea.com/music/2026/11/03/2026110308143414845",
+   "date": "2026-11-03"
+  },
+  {
+   "claim": "11/15 MMA2026 고척돔, BANG BANG 올해의 베스트송 포함 5관왕, 무대 DEAR.CUPID+BANG BANG+Looks Can Kill",
+   "url": "https://korea.time.com/article/2026/11/16/ive-mma-2026-best-song-5-awards",
+   "date": "2026-11-16"
+  },
+  {
+   "claim": "안유진 수상 눈물, 5관왕",
+   "url": "https://www.chosun.com/entertainments/music/2026/11/16/ME4GINRWMUYWEMZUMY2DMNDCMQ/",
+   "date": "2026-11-16"
+  }
+ ],
+ "freshness": "2026-11-15(2일 전) MMA2026 무대 https://www.youtube.com/watch?v=tVzFbxTKaDI 1,593,778회 (2026-11-17 23:1x KST 측정)",
+ "main_audio": {
+  "src": "tVzFbxTKaDI",
+  "start": 443.95,
+  "end": 463.45,
+  "note": "MMA 라이브 원음 443.95-463.45 무편집(c1-c5). c1 무대 클로즈업(443.07-446.61 샷), c3+c4는 451.41-463.53 단일 크레인 샷(후렴 'Killin' with the rhythm' 훅). 이후 0.3s 크로스페이드로 곡 종료 후 환호(534.5-537.5)",
+  "tail": {
+   "src": "tVzFbxTKaDI",
+   "start": 534.5,
+   "end": 537.5,
+   "note": "곡 종료(532.5) 직후 현장 환호. c6 직캠 엔딩 포즈(173.5-176.5)와 같은 시각(직캠 t+361s). 0.3s 크로스페이드"
+  }
+ },
+ "duration": 22.5,
+ "source_types": [
+  "무대(MMA)",
+  "MV",
+  "시상 리액션",
+  "직캠(엔딩 포즈 B-roll)"
+ ],
+ "cuts": [
+  {
+   "n": "c1",
+   "step": 1,
+   "out": [
+    0.0,
+    1.9
+   ],
+   "type": "무대",
+   "url": "https://www.youtube.com/watch?v=tVzFbxTKaDI",
+   "src_range": [
+    443.95,
+    445.85
+   ],
+   "local": "src/stage_440_470.mp4",
+   "local_ss": 3.95,
+   "src_res": "2560x1440",
+   "crop": [
+    875,
+    0,
+    810,
+    1440
+   ],
+   "scale": 1.33,
+   "lipsync": true,
+   "sub": [
+    "13관왕 데뷔곡 팀인데도",
+    "[아쉬움] 남은 이번 컴백"
+   ],
+   "credit": "Melon MMA2026 2026.11.15",
+   "person": "미지목(이름 자막 없음)",
+   "scene": "샷 443.07-446.61(scdet thr3/4), 사용 443.95-445.85 단독 클로즈업(445.9부터 줌아웃 전에 끊음)",
+   "face": "눈 y≈0.31-0.37·입 y≈0.41-0.47 (출력 Y595-905)"
+  },
+  {
+   "n": "c2",
+   "step": 2,
+   "out": [
+    1.9,
+    7.5
+   ],
+   "type": "MV",
+   "url": "https://www.youtube.com/watch?v=rsNhWkC4neE",
+   "src_range": [
+    47.5,
+    53.1
+   ],
+   "local": "src/mv_46_58.mp4",
+   "local_ss": 1.5,
+   "src_res": "2560x1440",
+   "crop": [
+    875,
+    0,
+    810,
+    1440
+   ],
+   "scale": 1.33,
+   "lipsync": false,
+   "sub": [
+    "활동 끝나고 딱 2주 뒤",
+    "[고척돔] 연말 시상식 무대"
+   ],
+   "credit": "IVE 'Looks Can Kill' MV",
+   "person": "미지목",
+   "scene": "MV 단일 샷 47.25-57.47 (HQ scdet thr3 경계 47.25/57.47, 내부 컷 0), 사용 47.5-53.1",
+   "face": "와이어 액션 멤버 얼굴 소형(출력 Y≈700-800), 헤드라인/자막과 비접촉",
+   "note": "MV 세트(설산 배경 와이어 장면) 원테이크. 147.04-152.46 익스트림 클로즈업은 컷은 없지만 머리 크기(~1000px)가 헤드라인~자막 사이 830px를 넘어 sub_face_check 불가 -> 교체"
+  },
+  {
+   "n": "c3",
+   "step": 3,
+   "out": [
+    7.5,
+    10.5
+   ],
+   "type": "무대",
+   "url": "https://www.youtube.com/watch?v=tVzFbxTKaDI",
+   "src_range": [
+    451.45,
+    454.45
+   ],
+   "local": "src/stage_440_470.mp4",
+   "local_ss": 11.45,
+   "src_res": "2560x1440",
+   "crop": [
+    875,
+    0,
+    810,
+    1440
+   ],
+   "scale": 1.33,
+   "zoom": [
+    1.0,
+    1.12
+   ],
+   "lipsync": true,
+   "sub": [
+    "이어지는 후렴 구간은",
+    "[6명 칼군무]까지 꼭 주목"
+   ],
+   "credit": "Melon MMA2026 2026.11.15",
+   "person": "미지목",
+   "note": "Slow creep zoom 1.0->1.12 상단 기준. 원음과 같은 시각이라 립싱크 100%",
+   "scene": "크레인 단일 샷 451.41-463.53 시작부(와이드→센터 멤버 푸시인), 내부 컷 0 (453.39 s3.3는 육안 확인 결과 같은 샷)"
+  },
+  {
+   "n": "c4",
+   "step": 4,
+   "out": [
+    10.5,
+    16.0
+   ],
+   "type": "무대",
+   "url": "https://www.youtube.com/watch?v=tVzFbxTKaDI",
+   "src_range": [
+    454.45,
+    459.95
+   ],
+   "local": "src/stage_440_470.mp4",
+   "local_ss": 14.45,
+   "src_res": "2560x1440",
+   "crop": [
+    875,
+    0,
+    810,
+    1440
+   ],
+   "scale": 1.33,
+   "lipsync": true,
+   "sub": [],
+   "credit": "Melon MMA2026 2026.11.15",
+   "person": "미지목",
+   "note": "후렴 훅 구간. c3와 같은 샷의 연속이라 컷 경계는 크롭/줌 리셋만",
+   "scene": "같은 크레인 단일 샷 451.41-463.53 안 454.45-459.95 (5.5s, 컷 0). 센터 멤버 가창 미디엄 → 6인 군무+불꽃으로 풀백"
+  },
+  {
+   "n": "c5",
+   "step": "4b",
+   "out": [
+    16.0,
+    19.5
+   ],
+   "type": "시상(대상 호명 직후)",
+   "url": "https://www.youtube.com/watch?v=sU_Tx1i5Q5s",
+   "src_range": [
+    16.8,
+    20.3
+   ],
+   "local": "src/award_10_25.mp4",
+   "local_ss": 6.8,
+   "src_res": "2560x1440",
+   "crop": [
+    570,
+    0,
+    810,
+    1440
+   ],
+   "scale": 1.33,
+   "lipsync": false,
+   "sub": [
+    "무대 끝난 그날 밤에만",
+    "[대상 포함 5관왕] 달성"
+   ],
+   "credit": "Melon MMA2026 올해의 베스트송",
+   "person": "IVE 단체(호명 11s 직후 리액션)",
+   "scene": "시상 단일 샷 11.53-24.01 (scdet thr3), 사용 16.8-20.3: 호명 후 멤버들이 모여 포옹하는 리액션",
+   "face": "20.4s 이후 하단 인물 얼굴이 자막 박스(Y1280-1500)에 들어와 그 전에 끊음"
+  },
+  {
+   "n": "c6",
+   "step": 5,
+   "out": [
+    19.5,
+    22.5
+   ],
+   "type": "직캠(엔딩 포즈)",
+   "url": "https://www.youtube.com/watch?v=ZmBkV2Rr1Gk",
+   "src_range": [
+    173.5,
+    176.5
+   ],
+   "local": "src/fancam_172_179.mp4",
+   "local_ss": 1.5,
+   "src_res": "2160x3840",
+   "crop": [
+    540,
+    80,
+    1080,
+    1920
+   ],
+   "scale": 1.0,
+   "lipsync": false,
+   "sub": [
+    "[뱅뱅] 시절 아이브파랑",
+    "[히어로] 아이브파, 어디?"
+   ],
+   "credit": "MMA2026 안유진 직캠 (connect)",
+   "person": "안유진(영상 제목 기준) 중심 바스트샷",
+   "note": "곡 끝 정지 엔딩 포즈(가창 없음) B-roll, 머리~허리 타이트 크롭. 마지막 0.8s 디졸브로 c1 첫 프레임(단독 얼굴 클로즈업)과 루프"
+  }
+ ],
+ "headline_until": 6.0,
+ "notes": [
+  "헤드라인 0-6.0s(c1-c2) 노출 유지",
+  "c6 직캠은 노래가 끝난 뒤 정지 포즈라 입 모양 싱크 문제 없음. 직캠을 빼면 화면 종류는 무대·MV·시상 3종(시상을 비하인드로 인정받을 때)",
+  "Melon 로고(우상단)·MMA 그래픽(좌상단)은 9:16 크롭 밖. 방송 3사 로고 없음",
+  "메인 오디오 443.95-463.45 무편집. 무대 컷 c1/c3/c4는 원음과 같은 시각(립싱크 100%), c2 MV·c5 시상·c6 엔딩 포즈는 B-roll",
+  "rev3(원영이 2차 수정): c4가 크레인 단일 샷 안에 있도록 오디오 창 이동. 싱어 클로즈업 단독 4.5s+ 샷(481.31-487.85/487.85-493.39) 앞 10-11s 지점이 플래시 컷 구간(473-479.25)이라 립싱크 c1 불가 → 와이드→미디엄 크레인 샷 선택"
+ ],
+ "revision": 2,
+ "subtitle_style": "blackbox"
+}

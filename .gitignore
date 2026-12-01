@@ -1,0 +1,35 @@
+# Python
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Media & render outputs
+media/
+reels/
+qc_packages/
+*.mp4
+*.mov
+*.mkv
+*.wav
+*.mp3
+*.m4a
+*.jpg
+*.jpeg
+*.png
+
+# Secrets & credentials
+.env
+.env.*
+*secret*
+*token*
+*credentials*
+*.pem
+*.key
+cookies*.txt
+
+# OS / IDE
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
